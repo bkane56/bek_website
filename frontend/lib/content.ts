@@ -5,7 +5,7 @@ export const siteMeta = {
   siteTitle: "Brian E. Kane — Senior Software Engineer",
   shortTitle: "Brian E. Kane",
   description:
-    "Senior software engineer building production-grade web and AI systems with React, Java, and modern LLM/RAG workflows.",
+    "Senior Full-Stack Engineer specializing in applied AI systems",
   tagline: "Serious about engineering. Not overly serious about myself.",
 };
 

@@ -1,4 +1,4 @@
 export const resumeFiles = {
-  pdf: "/resume/Brian_Kane_Full_Stack_AI_Engineer_Resume.pdf",
+  pdf: "/resume/Brian_Kane_Resume_Hiring_Manager.pdf",
   markdownView: "/resume",
 } as const;
