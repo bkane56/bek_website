@@ -35,7 +35,7 @@ describe("FeaturedProjects real data behavior", () => {
       .getByRole("heading", { name: "The Hallucination Tribunal" })
       .closest("article");
     expect(tribunalCard).not.toBeNull();
-    expect(within(tribunalCard!).getByText("RAG Document Assistant")).toBeVisible();
+    expect(within(tribunalCard!).getByText("Multi-Agent AI Verification and Evidence Evaluation")).toBeVisible();
     expect(within(tribunalCard!).getByRole("link", { name: /open demo/i })).toBeVisible();
     expect(within(tribunalCard!).getByRole("link", { name: /^github$/i })).toBeVisible();
 

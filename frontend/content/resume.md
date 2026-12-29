@@ -1,90 +1,92 @@
 # Brian E. Kane
 
-**Senior Full-Stack Engineer | Applied AI Systems | Healthcare Technology**  
-River Ranch, FL | Remote Only | [BrianEKane.com](https://www.brianekane.com) | [github.com/bkane56](https://github.com/bkane56) | [linkedin.com/in/brian-kane-396a8862](https://www.linkedin.com/in/brian-kane-396a8862/)
+**Full-Stack AI Engineer | Senior Software Engineer | Healthcare Technology**\
+River Ranch, FL | Remote, occasional travel | [BrianEKane.com](https://www.brianekane.com) | [github.com/bkane56](https://github.com/bkane56) | [linkedin.com/in/brian-kane-396a8862](https://www.linkedin.com/in/brian-kane-396a8862/)
 
 ## Professional Summary
 
-Senior full-stack engineer with 11 years of enterprise software delivery experience building React, Java/Spring, Python/FastAPI, API, and AWS systems. Now specializing in applied AI, including RAG, agent workflows, model orchestration, machine learning, and AI evaluation. Former healthcare practitioner and clinical neurology practice leader with multi-decade experience in patient care, healthcare operations, and multidisciplinary collaboration. Best suited for teams that need a production-minded engineer to build reliable AI products across frontend, backend, cloud, and healthcare workflows.
+Senior full-stack engineer with over 10 years in enterprise React, Java/Spring, REST APIs, and production systems, including Cigna Node.js and RAG work. Builds independent Python/FastAPI and agentic AI applications. Combines 30 years of clinical practice with secure healthcare engineering, accessibility, testing and mentoring.
 
 ## Core Skills
 
-**Applied AI and ML:** LLM applications, RAG, embeddings, vector databases, agentic workflows, MCP tooling, prompt and context engineering, AI evaluation, model orchestration, machine-learning and time-series experimentation  
-**Frontend:** React, Next.js, TypeScript, JavaScript, React Router, Redux, Tailwind CSS, responsive UI, accessibility  
-**Backend:** Java, Spring Boot, REST APIs, Python, FastAPI, Pydantic, OAuth2, Maven, JUnit, Hibernate  
-**Cloud and DevOps:** AWS, Docker, Terraform, CI/CD, Vercel, Render, Pivotal Cloud Foundry to AWS migration  
-**Leadership:** Mentoring, stakeholder collaboration, architecture contribution, cross-functional delivery, documentation, code review  
+**Applied AI and ML:** OpenAI Agents SDK, RAG, embeddings, BM25/RRF/MMR, LangChain, LangGraph, CrewAI, MCP, LLM evaluation, Langfuse, OpenTelemetry\
+**Frontend:** React, Next.js, TypeScript, JavaScript, Redux, Figma implementation, accessibility\
+**Backend:** Java, Spring Boot, REST APIs, Node.js, Python, FastAPI, Pydantic, OAuth2, Hibernate; projects: WebFlux, Reactor\
+**Cloud and Delivery:** AWS Bedrock, Lambda, S3, DynamoDB, API Gateway, CloudFront, IAM, Docker, Terraform, GitHub Actions/OIDC, GitLab, Kubernetes/Helm, CI/CD\
+**Project Data:** PostgreSQL, pgvector, SQLAlchemy, ChromaDB, Pinecone, InstantDB, MongoDB, DynamoDB\
+**Engineering Approach:** Requirements first, review agent plans, implement in small steps, verify code, authorization and model output. JUnit, pytest, Playwright, SonarQube.
 
 ## Selected AI and Full-Stack Projects
 
-### [The Hallucination Tribunal](https://hallucination-tribunal.vercel.app) | 2026
-**RAG Document Assistant | Multi-Agent Verification Workflow**  
+### [The Hallucination Tribunal v2.0](https://hallucination-tribunal.vercel.app) | 2026
+**Multi-Agent AI Verification and Evidence Evaluation**\
 [GitHub repository](https://github.com/bkane56/Hallucination_Tribunal)
 
-- Built a controlled-corpus RAG application with hybrid retrieval and a Witness, Prosecutor, and Judge workflow for claim-level verification.
-- Implemented citation-aware responses, multi-format document ingestion, provider flexibility, evaluation workflows, automated testing, and cloud deployment.
-- **Tech:** Next.js, TypeScript, Python, FastAPI, ChromaDB, BM25, OpenAI, optional Ollama, Vercel, Render
+- Released multi-agent RAG verification with independent retrieval, citation authorization, bounded correction, and insufficient-evidence handling.
+- Hybrid vector/BM25 retrieval, reciprocal rank fusion (RRF), and automated tests.
+- **Tech:** Next.js, FastAPI, ChromaDB, OpenAI, Vercel, Render
 
 ### [MediNotes Pro](https://saas-bice-iota.vercel.app) | 2026
-**Healthcare-Focused AI Documentation Assistant**  
+**Healthcare-Focused AI Documentation Assistant**\
 [GitHub repository](https://github.com/bkane56/consultationAI)
 
-- Built a healthcare-oriented AI assistant that transforms synthetic consultation notes into structured visit summaries, clinician next steps, and patient-friendly communication.
-- Designed private containerized Ollama inference, authentication, SSE streaming, and explicit PHI/PII-conscious demo boundaries using synthetic data only.
-- **Tech:** Next.js, React, TypeScript, Python, FastAPI, Docker, Ollama, Clerk, SSE, Vercel, Render
+- Transforms synthetic healthcare consultations into structured summaries, with Clerk authentication, SSE streaming and private Ollama inference.
+- Uses synthetic data only; designed with privacy-conscious inference boundaries.
+- **Tech:** FastAPI, Next.js, Clerk, SSE, Docker, Ollama
 
 ### [AI Digital Twin](https://duz835cs0raav.cloudfront.net) | 2025 - Present
-**Portfolio AI Assistant | Full-Stack AWS Application**  
+**Portfolio AI Assistant | Full-Stack AWS Application**\
 [GitHub repository](https://github.com/bkane56/twin)
 
-- Built a live conversational AI assistant grounded in professional background, resume content, project summaries, and curated context.
-- Implemented a typed FastAPI backend, AWS Bedrock and Amazon Nova inference, S3 session memory, Terraform infrastructure, and GitHub Actions deployment using OIDC.
-- **Tech:** Next.js, React, TypeScript, Python, FastAPI, AWS Bedrock, Amazon Nova, S3, CloudFront, Terraform, GitHub Actions
+- Deployed a conversational AWS Bedrock/Nova assistant with a FastAPI backend on Lambda, API Gateway, S3, CloudFront, Terraform, and GitHub Actions OIDC.
+- **Tech:** Next.js, React, Python, FastAPI, AWS Bedrock, Amazon Nova, Terraform, GitHub Actions
 
 ## Additional Applied AI Projects
 
-- **[InvestAI](https://github.com/bkane56/stock_trader):** AI-assisted paper-trading platform with deterministic risk controls, portfolio-aware recommendations, and an auditable decision ledger.
-- **[RAGOps Platform](https://github.com/bkane56/RAGOps):** RAG lifecycle platform for ingestion, retrieval comparison, citation validation, pgvector, and evaluation.
-- **[National Park Trip Planner](https://github.com/bkane56/national_park_crew):** CrewAI role-based multi-agent orchestration with safe demo behavior and streamed workflow output.
-- **[Insurellm RAG Explorer](https://github.com/bkane56/rag_demo):** LangChain-based RAG explorer for comparing embeddings and visualizing vector-store behavior.
+- **[InvestAI](https://github.com/bkane56/stock_trader):** Paper trading with InstantDB authentication, human approval, deterministic risk rules, audit and LLM budget controls.
+- **[RAGOps Platform](https://github.com/bkane56/RAGOps):** PostgreSQL/pgvector, SQLAlchemy, retrieval comparisons and evaluation.
+- **[National Park Trip Planner](https://github.com/bkane56/national_park_crew):** CrewAI multi-agent orchestration.
+- **[Insurellm RAG Explorer](https://github.com/bkane56/rag_demo):** LangChain, MMR, ChromaDB, embedding comparison and t-SNE visualization.
 
 ## Professional Experience
 
 ### Express Scripts / The Cigna Group / Evernorth | October 2015 - May 2026
 **Software Advisor | Senior Software Analyst | Software Analyst | Intern**
 
-- Selected as one of eight engineers chosen to help lead modernization of the Express Scripts consumer-facing web platform into a React and Java/Spring architecture.
-- Helped improve page-load performance by approximately 20%, reduce errors by 25%, increase digital usage by 30-40%, and contribute to a 30% reduction in phone-based orders.
-- Built and enhanced customer-facing features for Order Status, Automatic Refill, Delivery Date Changes, and Over-the-Counter Medications.
-- Worked across frontend, backend, API, and integration layers using React, React Router, Redux, JavaScript, TypeScript, Java, Spring Boot, REST APIs, Maven, JUnit, OAuth2, and Hibernate.
-- Contributed to application and infrastructure migration from Pivotal Cloud Foundry to AWS, strengthening cloud deployment, scalability, and production operations experience.
-- Helped establish frontend component patterns, implementation standards, and accessible user experiences meeting A11y testing requirements.
-- Trained and mentored 10-15 junior and mid-level engineers in React and Java-based full-stack development.
-- Partnered daily with business stakeholders, translated requirements into production-ready software, and contributed to architecture decisions in a large-scale healthcare environment.
+- Member of the original eight-engineer team modernizing consumer pharmacy services using React and Java/Spring.
+- Helped improve load times by approximately 20%, reduce errors by 25%, increase digital usage by 30-40%, and reduce phone orders by 30%.
+- Delivered prescription refills, order status, date changes and OTC features, including workflows for TRICARE beneficiaries.
+- Implemented Figma designs as accessible, reusable React components; built backend authorization and identified state-sensitive OTC compliance risks.
+- Contributed to a production RAG Help Agent for claims questions, including approximately one year of Node.js service work.
+- Deployed on Pivotal Cloud Foundry and AWS; configured Kubernetes/Helm releases. Used GitHub and GitLab (last 1.5-2 years at Cigna).
+- Built UI/API test datasets for unit and live QA testing; supported Jenkins/SonarQube quality gates, blue/green releases, Splunk, Dynatrace and New Relic.
+- Mentored 10-15 engineers; collaborated on API contracts and architecture; extended shared Customer Services code when needed.
 
-## Independent Applied AI Engineering | 2025 - Present
+### Independent Applied AI Engineering | 2025 - Present
 
-- Designed and deployed full-stack AI applications using Next.js, React, Python, FastAPI, AWS Bedrock, Ollama, OpenAI models, vector databases, Docker, Terraform, and CI/CD.
-- Built RAG systems with hybrid retrieval, evidence citations, claim-level validation, document ingestion, and evaluation-oriented iteration.
-- Implemented deterministic validation, risk, privacy, and cost controls around probabilistic model output and agent workflows.
-- Developed machine-learning and time-series forecasting experiments using historical market data, with the forecasting project being prepared for public portfolio release.
-- Used CrewAI, MCP-based tooling, multi-step orchestration, automated testing, and deployment-minded engineering practices.
+- Deployed AI apps with React/Next.js, FastAPI, AWS Bedrock, Ollama, Terraform and CI/CD; explored databases and retrieval strategies in independent projects.
+- Built agent workflows in projects and coursework using OpenAI Agents SDK, LangGraph, LangChain, CrewAI and MCP; used Langfuse, OpenTelemetry and tracing.
+- Practiced requirements-first development: scoped Cursor agent plans, incremental implementation, code review and tests.
+- Verified citations, structured outputs, retrieval, failure handling and security boundaries.
 
 ## Prior Healthcare Leadership
 
 ### Clinical Practice / Chiropractic Neurology | 1984 - 2014
 **Chiropractic Physician | Clinical Neurology Practice Leader | Solo Practitioner**
 
-- Practiced in solo and large multidisciplinary clinical environments, including leadership in clinical neurology-focused patient-care workflows.
-- Built deep experience in clinical reasoning, patient communication, documentation, healthcare operations, and interdisciplinary collaboration.
-- Developed early hands-on technical experience by networking clinic systems and supporting operational technology needs before transitioning fully into software engineering.
-- Brings healthcare workflow understanding and domain credibility to clinical documentation, patient-facing systems, insurance, pharmacy, and healthtech software.
+- Practiced for 30 years in solo and multidisciplinary clinics; led clinical neurology services.
+- Worked across clinical teams, patient communication, documentation and healthcare operations.
+- Networked clinical systems and supported operational technology before transitioning to software engineering.
 
 ## Education and Professional Development
 
 - Diplomate, American Board of Chiropractic Neurology
 - Doctor of Chiropractic, Logan University
-- B.S. Human Anatomy and B.S. Human Biology, Logan University
-- B.S. Zoology, Physics and Chemistry minors, Eastern Illinois University
-- Additional graduate study in recombinant genetics
-- **Recent AI professional development:** Agentic AI engineering, LLM engineering, RAG, QLoRA, production AI systems, n8n and voice-agent workflows, and AI-assisted software development.
+- B.S. Human Anatomy; B.S. Human Biology, Logan University
+- B.S. Zoology; Physics and Chemistry minors, Eastern Illinois University
+- Graduate study in recombinant genetics
+- **Recent AI coursework:** Agentic AI, LLM engineering, QLoRA fine-tuning and evaluation, PyTorch, scikit-learn, n8n.
+
+## Target Roles
+
+Full-Stack AI Engineer, Applied AI Engineer, Senior Software Engineer, AI Solutions Engineer

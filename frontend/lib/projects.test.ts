@@ -64,7 +64,7 @@ describe("featuredProjects data", () => {
   it("links The Hallucination Tribunal to the Vercel demo and GitHub repo", () => {
     const tribunal = featuredProjects.find((p) => p.title === "The Hallucination Tribunal");
     expect(tribunal).toBeDefined();
-    expect(tribunal!.subtitle).toBe("RAG Document Assistant");
+    expect(tribunal!.subtitle).toBe("Multi-Agent AI Verification and Evidence Evaluation");
     expect(tribunal!.status).toBe("live");
     expect(tribunal!.demoUrl).toBe(siteLinks.hallucinationTribunalDemo);
     expect(tribunal!.githubUrl).toBe(siteLinks.hallucinationTribunalRepo);

@@ -42,6 +42,10 @@ export function clientPublicEnv(): Record<string, string> {
 
 const nextConfig: NextConfig = {
   env: clientPublicEnv(),
+  outputFileTracingRoot: frontendDir,
+  turbopack: {
+    root: frontendDir,
+  },
 };
 
 export default nextConfig;
