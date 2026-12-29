@@ -34,7 +34,7 @@ describe("marketing sections", () => {
     render(<AIFocus />);
 
     expect(screen.getByRole("heading", { name: /AI focus/i })).toBeVisible();
-    expect(screen.getByText(/practical applications of modern AI systems/i)).toBeInTheDocument();
+    expect(screen.getByText(aiFocus.intro)).toBeInTheDocument();
     expect(screen.getByText(aiFocus.bullets[0])).toBeInTheDocument();
   });
 

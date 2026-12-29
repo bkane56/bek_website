@@ -42,6 +42,17 @@ export function clientPublicEnv(): Record<string, string> {
 
 const nextConfig: NextConfig = {
   env: clientPublicEnv(),
+
+  // Preserve local workspace resolution while allowing
+  // Vercel to manage its deployment paths.
+  ...(process.env.VERCEL !== "1"
+    ? {
+        outputFileTracingRoot: frontendDir,
+        turbopack: {
+          root: frontendDir,
+        },
+      }
+    : {}),
 };
 
 export default nextConfig;
