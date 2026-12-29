@@ -32,8 +32,10 @@ export const featuredProjects: ProjectCard[] = [
       "AWS Bedrock",
       "Amazon Nova",
       "Terraform",
-      "GitHub Actions",
+      "GitHub Actions / OIDC",
       "Amazon S3",
+      "AWS Lambda",
+      "API Gateway",
       "CloudFront",
     ],
     status: "live",
@@ -44,7 +46,7 @@ export const featuredProjects: ProjectCard[] = [
     title: "InvestAI",
     subtitle: "AI-Assisted Paper Trading Platform",
     description:
-      "Full-stack paper-trading platform with a React SPA, FastAPI backend, and OpenAI Agents SDK orchestration. Morning briefings flow through a deterministic pipeline: candidate scoring, market data, portfolio state, risk rules, then structured AI recommendations with a full decision ledger. Demonstrates responsible AI (manual/assisted/autonomous modes), cost-aware LLM usage, InstantDB persistence, WCAG-tested UI, and Vercel + Render deployment.",
+      "Full-stack paper-trading platform with a React SPA, FastAPI backend, and OpenAI Agents SDK orchestration. Combines deterministic risk rules, market data, portfolio state, and structured AI recommendations. Supports manual, human-approved, and autonomous paper-trading workflows with decision logging, LLM budget controls, InstantDB persistence, and an accessibility-tested UI. Demonstrates responsible AI (manual/assisted/autonomous modes), cost-aware LLM usage, and InstantDB persistence.",
     techStack: [
       "React 19",
       "Redux",
@@ -64,9 +66,9 @@ export const featuredProjects: ProjectCard[] = [
   },
   {
     title: "The Hallucination Tribunal",
-    subtitle: "RAG Document Assistant",
+    subtitle: "Multi-Agent AI Verification and Evidence Evaluation",
     description:
-      "Portfolio RAG app that answers questions from a controlled document corpus and subjects each answer to adversarial review: Witness generates grounded responses, Prosecutor challenges claims, and Judge delivers transparent verdicts with citations. Demonstrates hybrid retrieval, multi-agent orchestration, claim-level verification, document ingestion, and an evaluation dashboard.",
+      "Multi-agent RAG application that subjects generated answers to adversarial review. A Witness generates grounded responses, a Prosecutor challenges individual claims, and a Judge evaluates the evidence and delivers cited verdicts. Implements independent evidence retrieval, hybrid search, citation authorization, bounded correction, insufficient-evidence handling, and an evaluation dashboard.",
     techStack: [
       "Next.js",
       "TypeScript",
@@ -75,7 +77,7 @@ export const featuredProjects: ProjectCard[] = [
       "FastAPI",
       "Pydantic",
       "ChromaDB",
-      "Hybrid retrieval (vector + BM25)",
+      "Hybrid retrieval (Vector / BM25 / RRF)",
       "Multi-agent pipeline",
       "OpenAI (optional Ollama)",
       "Vercel / Render",
@@ -88,7 +90,7 @@ export const featuredProjects: ProjectCard[] = [
     title: "Insurellm RAG Explorer",
     subtitle: "Interactive insurance knowledge base demo",
     description:
-      "Explore a fictional insurance company's document corpus (contracts, products, employees). Switch between embedding models to compare retrieval behavior, visualize the vector store in 2D and 3D t-SNE plots, and ask grounded questions with cited sources.",
+      "Interactive RAG environment built around a fictional insurance company's document corpus. Compare embedding models, explore maximum marginal relevance (MMR) retrieval, visualize vector-store relationships using 2D and 3D t-SNE plots, and ask grounded questions with cited sources. Demonstrates embedding selection and retrieval strategies influence RAG behavior.",
     techStack: [
       "Python",
       "Gradio",
@@ -96,6 +98,8 @@ export const featuredProjects: ProjectCard[] = [
       "LangChain",
       "Hugging Face Embeddings",
       "OpenAI",
+      "MMR retrieval",
+      "scikit-learn",
       "Plotly",
       "t-SNE",
     ],
